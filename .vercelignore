@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+backups/
+resources22/
+tests/
+tools/
+phpunit*.xml
+storage/logs/*.log
